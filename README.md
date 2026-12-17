@@ -6,12 +6,12 @@ Application web autonome (HTML/JavaScript), en français, sans compte utilisateu
 
 ## Utilisation
 
-1. Ouvrir un PDF local, ou le plan fictif de démonstration.
-2. Choisir un pictogramme dans le catalogue et cliquer sur le plan, ou le glisser-déposer.
-3. En mode Sélection, déplacer les pictogrammes, les redimensionner en millimètres, leur donner un numéro ou les faire pivoter.
+1. Ouvrir un ou plusieurs PDF locaux (ils seront réunis en un seul projet), ou le plan fictif de démonstration.
+2. Choisir un pictogramme (les extincteurs sont distingués par leur agent, avec F001 et un libellé séparé) dans le catalogue et cliquer sur le plan, ou le glisser-déposer.
+3. Avec la Main, déplacer le plan à la souris ; la roulette permet de zoomer et Ajuster recentre. En mode Sélection, déplacer les pictogrammes, les redimensionner en millimètres, leur donner un numéro ou les faire pivoter.
 4. La légende de la page comptabilise automatiquement les pictogrammes utilisés. Elle peut être déplacée et redimensionnée.
 5. Enregistrer un fichier .lmvplans pour conserver le PDF original, les annotations et la bibliothèque d'images personnalisées.
-6. Exporter le PDF annoté ; le PDF d'origine reste intact. Le fond PDF n'est pas rasterisé : seul le calque d'annotations est ajouté sous forme d'image haute résolution.
+6. Exporter le PDF annoté ; le PDF d'origine reste intact. Le fond PDF n'est pas rasterisé : les pictogrammes et la légende sont ajoutés en calques locaux haute résolution.
 
 Les symboles ISO 7010 sont des reproductions de signes normalisés issues du paquet isosafety de TeX Live, pas une certification du produit ni du plan. Les repères bleus/jaunes/rouges de la catégorie Technique sont des repères graphiques provisoires, à valider avec le conseiller en prévention et la Zone de secours du Brabant wallon ; ceux-ci peuvent être remplacés par des pictogrammes fournis par les services compétents à l'aide du bouton Ajouter.
 
